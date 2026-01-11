@@ -1,0 +1,9 @@
+[package]
+name = "rust-2048"
+version = "0.1.0"
+edition = "2021"
+authors = ["Smooth Pudding"]
+description = "A CLI implementation of the 2048 game"
+
+[dependencies]
+rand = "0.8"
